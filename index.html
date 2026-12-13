@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover beautiful jewellery, watches, hair accessories and fashion accessories at Dainty Studio.">
+  <meta name="theme-color" content="#171717">
+  <title>Dainty Studio | Accessories That Define You</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ghana Date and Time -->
+  <div class="top-strip">
+    <div class="top-strip-inner">
+      <span>Welcome to Dainty Studio</span>
+      <span id="ghana-clock">Ghana Time (GMT): Loading...</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-container">
+
+      <a href="#home" class="logo">
+        DAINTY <span>STUDIO</span>
+        <small>THE ART OF ACCESSORIZING</small>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About Us</a>
+        <a href="#how-to-order">How to Order</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="cart-button" id="open-cart">
+        <span>Bag</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <span class="eyebrow">STYLE IS IN THE DETAILS</span>
+
+        <h1>Little Details.<br><em>Big Statements.</em></h1>
+
+        <p>
+          Discover accessories that express your personality.
+          From timeless jewellery to elegant watches,
+          find the perfect finishing touch at Dainty Studio.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#shop" class="btn btn-primary">Explore Collection</a>
+          <a href="#about" class="btn btn-outline">Discover Our Story</a>
+        </div>
+      </div>
+
+      <div class="hero-note">ELEGANCE IN EVERY DETAIL</div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="welcome-section section-padding">
+      <div class="container welcome-grid">
+        <div class="welcome-image">
+          <img
+            src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85"
+            alt="Elegant fashion jewellery">
+        </div>
+
+        <div class="welcome-content">
+          <span class="eyebrow">WELCOME TO DAINTY STUDIO</span>
+          <h2>Accessories That<br><em>Speak Your Style.</em></h2>
+
+          <p>
+            The right accessory can transform an ordinary look
+            into something unforgettable. At Dainty Studio,
+            we celebrate individuality through beautiful
+            fashion accessories for both men and women.
+          </p>
+
+          <p>
+            Whether you love simple everyday pieces or
+            statement accessories, there's something here
+            to complement your style.
+          </p>
+
+          <a href="#shop" class="text-link">Explore Our Collection →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories-section section-padding" id="categories">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">FIND YOUR FAVOURITE</span>
+          <h2>Shop By <em>Category</em></h2>
+          <p>Explore the little details that make a big difference.</p>
+        </div>
+
+        <div class="category-grid">
+
+          <a href="#shop" class="category-card" data-category-link="Jewellery">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=85" alt="Jewellery collection">
+            <div class="category-info">
+              <h3>Jewellery</h3>
+              <span>Discover Collection →</span>
+            </div>
+          </a>
+
+          <a href="#shop" class="category-card" data-category-link="Watches">
+            <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=700&q=85" alt="Elegant watches">
+            <div class="category-info">
+              <h3>Watches</h3>
+              <span>Discover Collection →</span>
+            </div>
+          </a>
+
+          <a href="#shop" class="category-card" data-category-link="Hair Accessories">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=85" alt="Fashion styling">
+            <div class="category-info">
+              <h3>Hair Accessories</h3>
+              <span>Discover Collection →</span>
+            </div>
+          </a>
+
+          <a href="#shop" class="category-card" data-category-link="Other Accessories">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=85" alt="Fashion accessories">
+            <div class="category-info">
+              <h3>Other Accessories</h3>
+              <span>Discover Collection →</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop -->
+    <section class="shop-section section-padding" id="shop">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">THE DAINTY EDIT</span>
+          <h2>Our Featured <em>Collection</em></h2>
+          <p>Beautiful finishing touches for every occasion.</p>
+        </div>
+
+        <div class="shop-toolbar">
+          <div class="filter-buttons" id="filter-buttons">
+            <button class="filter-btn active" data-filter="All">All Products</button>
+            <button class="filter-btn" data-filter="Jewellery">Jewellery</button>
+            <button class="filter-btn" data-filter="Watches">Watches</button>
+            <button class="filter-btn" data-filter="Hair Accessories">Hair Accessories</button>
+            <button class="filter-btn" data-filter="Other Accessories">Others</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <!-- Products are generated by js/script.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Brand Statement -->
+    <section class="brand-banner">
+      <div class="brand-banner-overlay"></div>
+      <div class="container brand-banner-content">
+        <span class="eyebrow">YOUR STYLE. YOUR STORY.</span>
+        <h2>Make Every Detail<br><em>Count.</em></h2>
+        <a href="#shop" class="btn btn-primary">Shop The Collection</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section section-padding" id="about">
+      <div class="container about-grid">
+
+        <div class="about-content">
+          <span class="eyebrow">GET TO KNOW US</span>
+          <h2>A Little More<br><em>About Dainty Studio.</em></h2>
+
+          <p>
+            Dainty Studio is a fashion accessories brand
+            created for individuals who appreciate style,
+            confidence and the beauty of the little details.
+          </p>
+
+          <p>
+            We bring together jewellery, watches, hair
+            accessories and other fashion essentials for
+            both men and women.
+          </p>
+
+          <p>
+            Our goal is simple: to help you express yourself
+            and complete your look with accessories you'll love.
+          </p>
+
+          <a href="#contact" class="btn btn-dark">Get In Touch</a>
+        </div>
+
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85"
+            alt="Beautiful jewellery details">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Why Shop With Us -->
+    <section class="benefits-section section-padding">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">THE DAINTY EXPERIENCE</span>
+          <h2>Why Shop <em>With Us?</em></h2>
+        </div>
+
+        <div class="benefits-grid">
+
+          <div class="benefit-card">
+            <div class="benefit-icon">✦</div>
+            <h3>Beautiful Finds</h3>
+            <p>Discover stylish accessories for different tastes and occasions.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">♡</div>
+            <h3>For Everyone</h3>
+            <p>Fashion accessories for both men and women.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">✓</div>
+            <h3>Easy Ordering</h3>
+            <p>Choose your favourites and send your order directly through WhatsApp.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- How To Order -->
+    <section class="order-section section-padding" id="how-to-order">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">SIMPLE & CONVENIENT</span>
+          <h2>How To <em>Order</em></h2>
+          <p>Your favourite accessories are just a few steps away.</p>
+        </div>
+
+        <div class="order-steps">
+
+          <div class="order-step">
+            <span class="step-number">01</span>
+            <h3>Explore</h3>
+            <p>Browse our collections and discover your favourite pieces.</p>
+          </div>
+
+          <div class="order-step">
+            <span class="step-number">02</span>
+            <h3>Add To Bag</h3>
+            <p>Add your selected products to your shopping bag.</p>
+          </div>
+
+          <div class="order-step">
+            <span class="step-number">03</span>
+            <h3>Checkout</h3>
+            <p>Enter your name, phone number and delivery details.</p>
+          </div>
+
+          <div class="order-step">
+            <span class="step-number">04</span>
+            <h3>Confirm On WhatsApp</h3>
+            <p>Send your order to Dainty Studio and receive confirmation.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Policies -->
+    <section class="policy-section section-padding" id="policies">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">SHOP WITH CONFIDENCE</span>
+          <h2>Shopping <em>Information</em></h2>
+        </div>
+
+        <div class="policy-grid">
+
+          <div class="policy-card">
+            <h3>Ordering Policy</h3>
+            <p>Orders are submitted through WhatsApp. Your order is confirmed after Dainty Studio reviews and responds to your request.</p>
+          </div>
+
+          <div class="policy-card">
+            <h3>Delivery Policy</h3>
+            <p>Delivery arrangements, charges and estimated delivery times will be communicated during order confirmation.</p>
+          </div>
+
+          <div class="policy-card">
+            <h3>Returns & Exchanges</h3>
+            <p>Please contact Dainty Studio directly to discuss any issue with an order and confirm the applicable return or exchange arrangements.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section section-padding" id="contact">
+      <div class="container contact-content">
+
+        <span class="eyebrow">WE'D LOVE TO HEAR FROM YOU</span>
+        <h2>Let's Connect.</h2>
+
+        <p>
+          Have a question about a product or need help
+          with your order? Get in touch with us.
+        </p>
+
+        <a href="https://wa.me/233503319009" target="_blank" rel="noopener" class="btn btn-primary">
+          Chat With Us On WhatsApp
+        </a>
+
+        <div class="contact-number">
+          <span>Call or WhatsApp</span>
+          <strong>050 331 9009</strong>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          DAINTY <span>STUDIO</span>
+          <small>THE ART OF ACCESSORIZING</small>
+        </a>
+        <p>Little details. Big statements. Accessories that celebrate your style.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About Us</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Customer Care</h3>
+        <a href="#how-to-order">How to Order</a>
+        <a href="#policies">Shopping Policies</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Get In Touch</h3>
+        <p>Ghana</p>
+        <p>050 331 9009</p>
+        <a href="https://wa.me/233503319009" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="current-year"></span> Dainty Studio. All Rights Reserved.</p>
+      <p>Designed with care.</p>
+      <p class="powered-by">
+  POWERED BY <span>FOCUS PROFESSIONALS</span>
+</p>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag">
+
+    <div class="cart-header">
+      <div>
+        <span class="eyebrow">YOUR SELECTION</span>
+        <h2>Shopping Bag</h2>
+      </div>
+      <button class="close-cart" id="close-cart" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+      <p class="empty-cart">Your shopping bag is currently empty.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cart-total">GH₵0.00</strong>
+      </div>
+
+      <p class="cart-note">Delivery charges, if applicable, will be confirmed on WhatsApp.</p>
+
+      <button class="btn btn-primary checkout-button" id="checkout-button">
+        Proceed To Checkout
+      </button>
+
+      <button class="continue-shopping" id="continue-shopping">
+        Continue Shopping
+      </button>
+    </div>
+
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkout-modal">
+
+    <div class="checkout-modal">
+
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">ALMOST THERE</span>
+          <h2>Complete Your Order</h2>
+        </div>
+        <button class="close-modal" id="close-modal" aria-label="Close checkout">×</button>
+      </div>
+
+      <form id="checkout-form">
+
+        <label for="customer-name">Full Name</label>
+        <input type="text" id="customer-name" name="name" placeholder="Enter your full name" required>
+
+        <label for="customer-phone">Phone Number</label>
+        <input type="tel" id="customer-phone" name="phone" placeholder="Enter your phone number" required>
+
+        <label for="customer-address">Delivery Address</label>
+        <textarea id="customer-address" name="address" placeholder="Enter your delivery location" rows="3" required></textarea>
+
+        <label for="customer-note">Additional Note (Optional)</label>
+        <textarea id="customer-note" name="note" placeholder="Any special instructions?" rows="2"></textarea>
+
+        <div class="checkout-summary">
+          <span>Order Total</span>
+          <strong id="checkout-total">GH₵0.00</strong>
+        </div>
+
+        <button type="submit" class="btn btn-primary checkout-submit">
+          Send Order To WhatsApp
+        </button>
+
+        <p class="checkout-disclaimer">
+          Your order will be sent to Dainty Studio for confirmation.
+          No online payment is collected on this website.
+        </p>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
